@@ -16,6 +16,7 @@ module ALU(a, b, en, opcode, result);
   wire n_18, n_19, n_20, n_21, n_22, n_23, n_25, n_26;
   wire n_27, n_28, n_29, n_30, n_31, n_32, n_33, n_46;
   wire n_47, n_50, n_51, n_56, n_79, n_80;
+  
   TBUFX12 g44__2398(.A (n_56), .OE (en), .Y (result[0]));
   TBUFX12 g43__5107(.A (n_51), .OE (en), .Y (result[1]));
   CLKINVX12 g1912(.A (n_80), .Y (result[17]));
@@ -52,6 +53,7 @@ module ALU(a, b, en, opcode, result);
   TBUFX12 g39__7482(.A (n_47), .OE (en), .Y (result[5]));
   TBUFX12 g42__4733(.A (n_47), .OE (en), .Y (result[2]));
   TBUFX12 g41__6161(.A (n_47), .OE (en), .Y (result[3]));
+  
   INVXL g1917(.A (n_47), .Y (n_50));
   OR2X1 g1918__9315(.A (n_9), .B (n_31), .Y (n_47));
   AOI33XL g1922__9945(.A0 (n_30), .A1 (b), .A2 (n_20), .B0 (opcode[0]),
