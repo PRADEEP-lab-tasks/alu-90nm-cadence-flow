@@ -24,6 +24,7 @@ module ALU(a, b, en, opcode, result);
   
   TBUFX12 g44__2398(.A (n_56), .OE (en), .Y (result[0]));
   TBUFX12 g43__5107(.A (n_51), .OE (en), .Y (result[1]));
+  
   CLKINVX12 g1912(.A (n_80), .Y (result[17]));
   CLKINVX12 g1909(.A (n_80), .Y (result[29]));
   CLKINVX12 g1913(.A (n_80), .Y (result[28]));
