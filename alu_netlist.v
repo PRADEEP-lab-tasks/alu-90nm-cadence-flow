@@ -15,6 +15,7 @@ module ALU(a, b, en, opcode, result);
   wire a, b, en;
   wire [3:0] opcode;
   wire [31:0] result;
+  
   wire n_2, n_3, n_4, n_5, n_6, n_7, n_8, n_9;
   wire n_10, n_11, n_12, n_13, n_14, n_15, n_16, n_17;
   wire n_18, n_19, n_20, n_21, n_22, n_23, n_25, n_26;
