@@ -5,9 +5,13 @@
 // Verification Directory fv/ALU 
 
 module ALU(a, b, en, opcode, result);
+  
   input a, b, en;
+  
   input [3:0] opcode;
+  
   output [31:0] result;
+  
   wire a, b, en;
   wire [3:0] opcode;
   wire [31:0] result;
