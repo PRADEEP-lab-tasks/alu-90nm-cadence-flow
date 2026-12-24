@@ -16,7 +16,6 @@
 //             and shift operations controlled by a 4-bit opcode with enable signal.
 ////////////////////////////////////////////////////////////////////////
 
-
 module ALU(
 input a,b,
 input en,
