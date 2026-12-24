@@ -41,7 +41,9 @@ case(opcode)
 4'b1110:result=a>>b;
 4'b1111:result=a/b;
 default: result=16'hxxxx;
+
 endcase
+  
 else
 result=16'hzzzz;
 end
